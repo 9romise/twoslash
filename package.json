@@ -7,7 +7,7 @@
   "scripts": {
     "typecheck": "tsc",
     "build": "pnpm -r run build",
-    "test": "vitest",
+    "test": "vitest twoslash-vue/test/fixtures",
     "lint": "eslint .",
     "bench": "vitest bench --run",
     "release": "bumpp -r && pnpm -r publish",
@@ -29,6 +29,7 @@
     "@typescript/twoslash": "catalog:",
     "@typescript/vfs": "catalog:",
     "@vitest/coverage-v8": "catalog:",
+    "@vueuse/components": "catalog:",
     "@vueuse/core": "catalog:",
     "bumpp": "catalog:",
     "eslint": "catalog:",

@@ -1,0 +1,42 @@
+{
+  "code": "<script setup lang=\"ts\">\nimport { vOnClickOutside } from '@vueuse/components'\n</script>\n\n<template>\n  <div v-on-click-outside=\"() => {}\" />\n</template>\n",
+  "nodes": [
+    {
+      "type": "hover",
+      "text": "(alias) const vOnClickOutside: ObjectDirective<HTMLElement, OnClickOutsideHandler<OnClickOutsideOptions<false>> | [(evt: any) => void, Omit<OnClickOutsideOptions<false>, \"controls\">], string, string>\nimport vOnClickOutside",
+      "start": 34,
+      "length": 15,
+      "target": "vOnClickOutside",
+      "line": 1,
+      "character": 9
+    },
+    {
+      "type": "hover",
+      "text": "(property) div: HTMLAttributes & ReservedProps",
+      "start": 103,
+      "length": 3,
+      "target": "div",
+      "line": 5,
+      "character": 3
+    },
+    {
+      "type": "hover",
+      "text": "(alias) const vOnClickOutside: ObjectDirective<HTMLElement, OnClickOutsideHandler<OnClickOutsideOptions<false>> | [(evt: any) => void, Omit<OnClickOutsideOptions<false>, \"controls\">], string, string>\nimport vOnClickOutside",
+      "start": 107,
+      "length": 15,
+      "target": "v-on-click-outs",
+      "line": 5,
+      "character": 7
+    },
+    {
+      "type": "hover",
+      "text": "(property) DirectiveBinding<OnClickOutsideHandler<OnClickOutsideOptions<false>> | [(evt: any) => void, Omit<OnClickOutsideOptions<false>, \"controls\">], string, string>.value: OnClickOutsideHandler<OnClickOutsideOptions<false>> | [(evt: any) => void, Omit<OnClickOutsideOptions<false>, \"controls\">]",
+      "start": 127,
+      "length": 8,
+      "target": "() => {}",
+      "line": 5,
+      "character": 27
+    }
+  ],
+  "flags": []
+}
